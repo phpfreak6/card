@@ -8,13 +8,14 @@
     {
       "name": "Jesse Pollak",
       "email": "jpollak92@gmail.com"
-    }, {
+    },
+    {
       "name": "Daniel Juhl",
       "email": "danieljuhl@gmail.com"
     }
   ],
   "scripts": {
-    "start": "gulp watch"
+    "start": "node init && gulp watch"
   },
   "devDependencies": {
     "bower": "~1.2.8",
